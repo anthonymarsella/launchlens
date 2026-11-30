@@ -37,7 +37,7 @@ python3 -B digest_server.py
 
 The local digest serves the reviewed sample at http://127.0.0.1:8765 . Marks there are stored in evidence/digest_feedback.json.
 
-The phone-ready copy is the static site in [docs/](docs/index.html). GitHub Pages is not on yet. Turn it on once, signed in to GitHub: open the repository Settings, choose Pages, set the source to Deploy from a branch, choose `main` and `/docs`, and save. The address is then https://anthonymarsella.github.io/launchlens/ . Search, switch views, and mark a project; those marks stay in that browser. To change the design, edit docs/styles.css and docs/index.html. To rebuild the cards after the fixture changes, run:
+The phone-ready copy is live at https://anthonymarsella.github.io/launchlens/ . Search, switch views, and mark a project; those marks stay in that browser. To change the design, edit docs/styles.css and docs/index.html. To rebuild the cards after the fixture changes, run:
 
 ~~~sh
 python3 -B export_site.py
