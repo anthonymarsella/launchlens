@@ -1,0 +1,22 @@
+{
+  "description": "Hypothetical inputs; not observed customer or cost data. USD. Income taxes excluded unless sensitivity shown.",
+  "starter_price": 149,
+  "team_price": 499,
+  "starter_share": 0.6,
+  "payment_rate": 0.029,
+  "billing_rate": 0.007,
+  "per_charge": 0.3,
+  "commission_rate": 0.2,
+  "refund_bad_debt_rate": 0.03,
+  "delivery_per_account": 12,
+  "monthly_churn": 0.05,
+  "direct_cac": 300,
+  "steady_fixed_and_exception": 5000,
+  "target_monthly_profit": 100000,
+  "growth_gross_additions_first_3_months": 10,
+  "growth_gross_additions_next_3_months": 20,
+  "growth_gross_additions_thereafter": 40,
+  "pilot_fixed_under_50": 600,
+  "fixed_50_to_149": 2000,
+  "fixed_150_plus": 5000
+}

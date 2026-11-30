@@ -1,0 +1,104 @@
+{
+  "status": "UNVALIDATED_SCENARIO",
+  "arpa": "289.0",
+  "steady_contribution": "184.8260",
+  "steady_threshold_accounts": 569,
+  "profit_at_570": "100350.82",
+  "paid_growth_target_month": 30,
+  "max_end_month_cumulative_deficit": "1601.74",
+  "max_pre_receipt_liquidity_need": "6370.28",
+  "tax_sensitivities": [
+    {
+      "illustrative_effective_tax": "0",
+      "required_accounts": 569
+    },
+    {
+      "illustrative_effective_tax": "0.20",
+      "required_accounts": 704
+    },
+    {
+      "illustrative_effective_tax": "0.30",
+      "required_accounts": 800
+    },
+    {
+      "illustrative_effective_tax": "0.40",
+      "required_accounts": 929
+    }
+  ],
+  "ramp": [
+    {
+      "month": 1,
+      "expected_accounts": "10.00",
+      "revenue": "2890.00",
+      "profit": "-1601.74"
+    },
+    {
+      "month": 2,
+      "expected_accounts": "19.50",
+      "revenue": "5635.50",
+      "profit": "296.61"
+    },
+    {
+      "month": 3,
+      "expected_accounts": "28.52",
+      "revenue": "8243.72",
+      "profit": "2100.04"
+    },
+    {
+      "month": 4,
+      "expected_accounts": "47.10",
+      "revenue": "13611.54",
+      "profit": "2811.55"
+    },
+    {
+      "month": 6,
+      "expected_accounts": "81.51",
+      "revenue": "23555.41",
+      "profit": "8287.14"
+    },
+    {
+      "month": 12,
+      "expected_accounts": "271.84",
+      "revenue": "78562.15",
+      "profit": "37320.97"
+    },
+    {
+      "month": 24,
+      "expected_accounts": "514.60",
+      "revenue": "148720.60",
+      "profit": "85831.29"
+    },
+    {
+      "month": 29,
+      "expected_accounts": "579.17",
+      "revenue": "167379.01",
+      "profit": "98732.45"
+    },
+    {
+      "month": 30,
+      "expected_accounts": "590.21",
+      "revenue": "170570.06",
+      "profit": "100938.87"
+    },
+    {
+      "month": 36,
+      "expected_accounts": "645.78",
+      "revenue": "186631.42",
+      "profit": "112044.33"
+    },
+    {
+      "month": 60,
+      "expected_accounts": "754.97",
+      "revenue": "218186.46",
+      "profit": "133862.73"
+    }
+  ],
+  "caveats": [
+    "No customer acquisition channel is measured.",
+    "Paid growth is sensitivity only, outside the default systems-only launch.",
+    "Fractional accounts are expected values.",
+    "Full monthly billing for new accounts is assumed.",
+    "Liquidity convention is specified; payout delays, failed charges, taxes and trials can worsen it.",
+    "All inputs must be replaced with actual cohort data."
+  ]
+}

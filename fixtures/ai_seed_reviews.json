@@ -1,0 +1,146 @@
+[
+  {
+    "source_id": "3461315",
+    "label": "not_relevant",
+    "evidence": "FOR NEW IDF & UPS ROOMS",
+    "analysis": "The office address is only the location of new IDF and UPS rooms. That technical-room scope is not a post-construction cleaning prospect.",
+    "timing": "unknown",
+    "buying_intent": "unknown"
+  },
+  {
+    "source_id": "3464280",
+    "label": "candidate",
+    "evidence": "INITIAL TENANT BUILD OUT OF GROUND FLOOR RETAIL SPACE",
+    "analysis": "A retail fit-out is relevant to screening for final-cleaning work. This permit does not establish an open cleaning bid.",
+    "timing": "unknown",
+    "buying_intent": "unknown"
+  },
+  {
+    "source_id": "3464643",
+    "label": "candidate",
+    "evidence": "INTERIOR REMODEL OF A COMMERCIAL SPACE",
+    "analysis": "A restaurant and bar interior remodel may need cleanup. Availability of a cleaning subcontract is unknown.",
+    "timing": "unknown",
+    "buying_intent": "unknown"
+  },
+  {
+    "source_id": "3451315",
+    "label": "not_relevant",
+    "evidence": "SOLAR PV MODULES",
+    "analysis": "The stated work is rooftop solar installation; the notice does not establish an interior cleaning opportunity.",
+    "timing": "unknown",
+    "buying_intent": "unknown"
+  },
+  {
+    "source_id": "3457375",
+    "label": "candidate",
+    "evidence": "CONSTRUCTION OF A 1-STORY 2174 SQ.FT. DRIVE THRU RESTAURANT",
+    "analysis": "New restaurant construction is a possible future cleaning prospect. No completion date is provided.",
+    "timing": "unknown",
+    "buying_intent": "unknown"
+  },
+  {
+    "source_id": "3459775",
+    "label": "candidate",
+    "evidence": "INTERIOR ALTERATIONS TO EXISTING OFFICE BUILDING",
+    "analysis": "Office interior alteration is relevant to screening. Do not infer that a subcontractor has not been selected.",
+    "timing": "unknown",
+    "buying_intent": "unknown"
+  },
+  {
+    "source_id": "3462844",
+    "label": "candidate",
+    "evidence": "GREY SHELL TENANT BUILD-OUT",
+    "analysis": "Commercial shell work could be relevant; shell completion is not tenant occupancy or a verified final-clean date.",
+    "timing": "unknown",
+    "buying_intent": "unknown"
+  },
+  {
+    "source_id": "3465191",
+    "label": "candidate",
+    "evidence": "INTERIOR ALTERATIONS TO AN EXISTING OFFICE SUITE 1150",
+    "analysis": "Office suite renovation may create cleaning scope; current procurement status is unknown.",
+    "timing": "unknown",
+    "buying_intent": "unknown"
+  },
+  {
+    "source_id": "3465317",
+    "label": "candidate",
+    "evidence": "INTERIOR ALTERATIONS TO APPROXIMATELY 2,227 SQ.FT. OF COMMERCIAL OFFICE SPACE",
+    "analysis": "The described interior office project is relevant. The reported construction cost is not a cleaning contract value.",
+    "timing": "unknown",
+    "buying_intent": "unknown"
+  },
+  {
+    "source_id": "3465461",
+    "label": "candidate",
+    "evidence": "INTERIOR ALTERATIONS TO THE 1ST FLOOR EYE CLINIC",
+    "analysis": "Medical office interior work may create cleaning scope; specialized cleaning requirements are not stated.",
+    "timing": "unknown",
+    "buying_intent": "unknown"
+  },
+  {
+    "source_id": "3465757",
+    "label": "candidate",
+    "evidence": "INTERIOR FIT-OUT FOR AN OUTPATIENT CLINIC/MEDICAL OFFICE",
+    "analysis": "A clinic fit-out is a possible prospect; no cleaning specification or selection status is available.",
+    "timing": "unknown",
+    "buying_intent": "unknown"
+  },
+  {
+    "source_id": "3466143",
+    "label": "candidate",
+    "evidence": "NEW PARTITIONS, MILLWORK, LIGHTING, AND FINISH WORK",
+    "analysis": "Suite 1625 is an interior tenant alteration with new finishes. Completion timing and any cleaning subcontract are unknown.",
+    "timing": "unknown",
+    "buying_intent": "unknown"
+  },
+  {
+    "source_id": "N3013378",
+    "label": "not_relevant",
+    "evidence": "LOW VOLTAGE/COMMUNICATION ELECTRICAL WORK",
+    "analysis": "A security installation alone is insufficient evidence of material post-construction cleaning scope.",
+    "timing": "unknown",
+    "buying_intent": "unknown"
+  },
+  {
+    "source_id": "3456604",
+    "label": "candidate",
+    "evidence": "TENANT IMPROVEMENTS FOR WAREHOUSE AND SUPPORT FUNCTIONS",
+    "analysis": "Warehouse tenant improvements could create cleaning work; scope and timing require confirmation.",
+    "timing": "unknown",
+    "buying_intent": "unknown"
+  },
+  {
+    "source_id": "N3012954",
+    "label": "not_relevant",
+    "evidence": "REPAIR OR ALTER DEVICES ON EXISTING CIRCUITS",
+    "analysis": "Minor electrical work is excluded from this initial product.",
+    "timing": "unknown",
+    "buying_intent": "unknown"
+  },
+  {
+    "source_id": "3459739",
+    "label": "not_relevant",
+    "evidence": "NO WORK TO RETAIL SPACE OR ANY OF THE OTHER TENANT SPACES",
+    "analysis": "The commercial keyword is misleading: this notice concerns a private garage and excludes the retail/tenant spaces.",
+    "timing": "unknown",
+    "buying_intent": "unknown"
+  },
+  {
+    "source_id": "3465424",
+    "label": "candidate",
+    "evidence": "INTERIOR TENANT BUILD-OUT",
+    "analysis": "Interior tenant work is relevant to screening. The source does not establish an available cleaning contract.",
+    "timing": "unknown",
+    "buying_intent": "unknown"
+  },
+  {
+    "source_id": "3451312",
+    "label": "candidate",
+    "evidence": "INTERIOR RENOVATION OF THE EXISTING FIRST FLOOR AND BASEMENT FOR NEW RETAIL TENANT SPACE",
+    "analysis": "The retail interior renovation is potentially relevant; residential work is explicitly excluded by the notice.",
+    "timing": "unknown",
+    "buying_intent": "unknown"
+  }
+]

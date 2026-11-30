@@ -1,0 +1,320 @@
+{
+  "retrieved_local_date": "2026-11-28",
+  "window_from": "2026-10-29",
+  "window_to_exclusive": "2026-11-28",
+  "source_query": "https://data.cityofchicago.org/resource/ydr8-5enu.json?%24where=issue_date%20%3E%3D%20'2026-10-29T00%3A00%3A00'%20AND%20issue_date%20%3C%20'2026-11-28T00%3A00%3A00'&%24order=issue_date%20DESC%2Cid%20ASC&%24limit=5000&%24select=id%2Cpermit_%2Cpermit_type%2Cissue_date%2Cwork_description%2Creported_cost%2Cstreet_number%2Cstreet_direction%2Cstreet_name%2Ccontact_1_type%2Ccontact_1_name%2Ccontact_2_type%2Ccontact_2_name%2Ccontact_3_type%2Ccontact_3_name%2Ccontact_4_type%2Ccontact_4_name%2Ccontact_5_type%2Ccontact_5_name%2Ccontact_6_type%2Ccontact_6_name%2Ccontact_7_type%2Ccontact_7_name%2Ccontact_8_type%2Ccontact_8_name%2Ccontact_9_type%2Ccontact_9_name%2Ccontact_10_type%2Ccontact_10_name%2Ccontact_11_type%2Ccontact_11_name%2Ccontact_12_type%2Ccontact_12_name%2Ccontact_13_type%2Ccontact_13_name%2Ccontact_14_type%2Ccontact_14_name%2Ccontact_15_type%2Ccontact_15_name",
+  "summary": {
+    "rows": 2360,
+    "oldest": "2026-10-29T00:00:00.000",
+    "newest": "2026-11-26T00:00:00.000",
+    "types": {
+      "PERMIT - SIGNS": 155,
+      "PERMIT – EXPRESS PERMIT PROGRAM": 1479,
+      "PERMIT - RENOVATION/ALTERATION": 446,
+      "PERMIT - NEW CONSTRUCTION": 110,
+      "PERMIT - ELEVATOR EQUIPMENT": 67,
+      "PERMIT - WRECKING/DEMOLITION": 73,
+      "PERMIT - REINSTATE REVOKED PMT": 30
+    }
+  },
+  "commercial_keyword_candidates": 142,
+  "examples": [
+    {
+      "id": "3461315",
+      "permit_": "101088798",
+      "permit_type": "PERMIT - RENOVATION/ALTERATION",
+      "issue_date": "2026-11-25T00:00:00.000",
+      "work_description": "SPR 2019 CBRC: INTERIOR ALTERATIONS TO EXISTING 39TH AND 40TH FLOOR OFFICE SPACES FOR NEW IDF & UPS ROOMS. LEVEL 39 IDF AND LEVEL 40 IDF AND UPS. SCOPE TO INCLUDE NEW PARTITIONS, CEILINGS, FINISHES AND ASSOCIATED MEP. NO CHANGE TO EXISTING USE. (BUSINESS / 1A)",
+      "reported_cost": "70000",
+      "street_number": "233",
+      "street_direction": "S",
+      "street_name": "WACKER DR",
+      "contractor_businesses": [
+        {
+          "name": "EXECUTIVE CONSTRUCTION , INC.",
+          "role": "CONTRACTOR-GENERAL CONTRACTOR"
+        }
+      ]
+    },
+    {
+      "id": "3464280",
+      "permit_": "101090152",
+      "permit_type": "PERMIT - NEW CONSTRUCTION",
+      "issue_date": "2026-11-25T00:00:00.000",
+      "work_description": "SELF-CERT 2019 CBC: INITIAL TENANT BUILD OUT OF GROUND FLOOR RETAIL SPACE WITH ASSOCIATED ELECTRICAL, PLUMBING, AND MECHANICAL WORK AS PER PLANS. (OCCUPANCY GROUP: M; CONSTRUCTION TYPE: 1B)",
+      "reported_cost": "250000",
+      "street_number": "4025",
+      "street_direction": "N",
+      "street_name": "CICERO AVE",
+      "contractor_businesses": [
+        {
+          "name": "NOVAK CONSTRUCTION COMPANY",
+          "role": "CONTRACTOR-GENERAL CONTRACTOR"
+        }
+      ]
+    },
+    {
+      "id": "3464643",
+      "permit_": "101090292",
+      "permit_type": "PERMIT - RENOVATION/ALTERATION",
+      "issue_date": "2026-11-25T00:00:00.000",
+      "work_description": "SELF-CERT 2019 CBRC: INTERIOR REMODEL OF A COMMERCIAL SPACE CONSISTING OF A BAR LOCATED ON THE FIRST FLOOR AND A RESTAURANT ON THE LOWER LEVEL (WACKER DRIVE) IN EXIST 6 STORY COMMERCIAL BLDG WITH LOWER LEVEL (OCCUPANCY A-2, DC-16, TYPE IV CONST)",
+      "reported_cost": "400000",
+      "street_number": "180",
+      "street_direction": "N",
+      "street_name": "WACKER DR",
+      "contractor_businesses": [
+        {
+          "name": "CRE8IVE VISION GROUP LLC",
+          "role": "CONTRACTOR-GENERAL CONTRACTOR"
+        }
+      ]
+    },
+    {
+      "id": "3451315",
+      "permit_": "101084280",
+      "permit_type": "PERMIT - RENOVATION/ALTERATION",
+      "issue_date": "2026-11-24T00:00:00.000",
+      "work_description": "SPR 2019 CBC: INSTALLATION OF 164.30 KWSTC SYSTEM USING (310) SILFAB SOLAR PV MODULES OR EQUIVALENT WITH 530 WATTS OF POWER EACH ON FLAT OFF OF 4-STORY CPS SCHOOL.",
+      "reported_cost": "1121560",
+      "street_number": "3200",
+      "street_direction": "S",
+      "street_name": "CALUMET AVE",
+      "contractor_businesses": [
+        {
+          "name": "AGAE CONTRACTORS, INC.",
+          "role": "CONTRACTOR-GENERAL CONTRACTOR"
+        }
+      ]
+    },
+    {
+      "id": "3457375",
+      "permit_": "101087047",
+      "permit_type": "PERMIT - NEW CONSTRUCTION",
+      "issue_date": "2026-11-24T00:00:00.000",
+      "work_description": "SPR 2019 CBC: PROPOSED REMOVAL OF EXISTING NON-ACCESSORY PARKING LOT AND CONSTRUCTION OF A 1-STORY 2174 SQ.FT. DRIVE THRU RESTAURANT WITH 7 OUTDOOR PARKING SPACES AND ASSOCIATED SITE WORK, INCLUDING FENCE AND TRASH ENCLOSURE PER PLANS (OCCUPANCY TYPE: B; CONSTRUCTION TYPE: IIIB",
+      "reported_cost": "1000000",
+      "street_number": "5947",
+      "street_direction": "S",
+      "street_name": "KEDZIE AVE",
+      "contractor_businesses": [
+        {
+          "name": "FORTICON LLC",
+          "role": "CONTRACTOR-GENERAL CONTRACTOR"
+        }
+      ]
+    },
+    {
+      "id": "3459775",
+      "permit_": "101088140",
+      "permit_type": "PERMIT - RENOVATION/ALTERATION",
+      "issue_date": "2026-11-24T00:00:00.000",
+      "work_description": "SELF-CERT 2019 CBRC: INTERIOR ALTERATIONS TO EXISTING OFFICE BUILDING ON THE 20TH FLOOR, OFFICE SUITE 2050. WORK INCLUDES DEMOLITION AND CONSTRUCTION OF PARTITIONS, DOORS, CEILINGS, LIGHTING, MILLWORK, AND FINISHES. NEW MECHANICAL, ELECTRICAL, AND PLUMBING WORK PER PLANS. (OCCUPANCY GROUP B; TYPE IA CONSTRUCTION)",
+      "reported_cost": "225000",
+      "street_number": "303",
+      "street_direction": "W",
+      "street_name": "MADISON ST",
+      "contractor_businesses": [
+        {
+          "name": "DEVELOPMENT SOLUTIONS, INC",
+          "role": "CONTRACTOR-GENERAL CONTRACTOR"
+        }
+      ]
+    },
+    {
+      "id": "3462844",
+      "permit_": "101089463",
+      "permit_type": "PERMIT - RENOVATION/ALTERATION",
+      "issue_date": "2026-11-24T00:00:00.000",
+      "work_description": "SELF-CERT 2019 CBRC: GREY SHELL TENANT BUILD-OUT FOR VACANT GROUND-LEVEL COMMERCIAL SPACE IN 5-STORY MIXED USE BUILDING 34 DWELLING UNITS AND BASEMENT. 34 EXISTING ON-SITE PARKING SPACES TO REMAIN. NO WORK TO DWELLING UNITS ABOVE. NO CHANGE TO DEMISING WALLS OR COMMON AREAS. BUILDING IS FULLY SPRINKLERED. OCCUPANCY GROUP B, CONSTRUCTION TYPE III-A.",
+      "reported_cost": "370000",
+      "street_number": "691",
+      "street_direction": "N",
+      "street_name": "MILWAUKEE AVE",
+      "contractor_businesses": [
+        {
+          "name": "BEAM CONSTRUCTION LLC",
+          "role": "CONTRACTOR-GENERAL CONTRACTOR"
+        }
+      ]
+    },
+    {
+      "id": "3465191",
+      "permit_": "101090552",
+      "permit_type": "PERMIT - RENOVATION/ALTERATION",
+      "issue_date": "2026-11-24T00:00:00.000",
+      "work_description": "SELF CERT 2019 CBRC: INTERIOR ALTERATIONS TO AN EXISTING OFFICE SUITE 1150 AS PER PLANS. WORK TO TO INCLUDE DEMO, NEW PARTITIONS, LIGHTING, MECHANICAL, AND ELECTRICAL. NO STRUCTURAL WORK. NO CHANGE IN USE. (CONSTRUCTION TYPE: 1A; OCCUPANCY: B-BUSINESS)",
+      "reported_cost": "260318",
+      "street_number": "1",
+      "street_direction": "N",
+      "street_name": "FRANKLIN ST",
+      "contractor_businesses": [
+        {
+          "name": "ALLEGIANCE CONSTRUCTION GROUP, INC.",
+          "role": "CONTRACTOR-GENERAL CONTRACTOR"
+        }
+      ]
+    },
+    {
+      "id": "3465317",
+      "permit_": "101090602",
+      "permit_type": "PERMIT - RENOVATION/ALTERATION",
+      "issue_date": "2026-11-24T00:00:00.000",
+      "work_description": "INTERIOR ALTERATIONS TO APPROXIMATELY 2,227 SQ.FT. OF COMMERCIAL OFFICE SPACE ON THE 39TH FLOOR IN THE CENTRAL BUSINESS DISTRICT.  NO STRUCTURAL WORK. SCOPE INCLUDES NEW METAL STUD/DRYWALL PARTITIONS, REVISED LIGHTING AND OUTLETS, NEW CARPET AND PAINT. THE PROPOSED USE IS BUSINESS. THE CURRENT USE IS BUSINESS. OCCUPANCY IS !A.",
+      "reported_cost": "480000",
+      "street_number": "110",
+      "street_direction": "N",
+      "street_name": "WACKER DR",
+      "contractor_businesses": [
+        {
+          "name": "DEVELOPMENT SOLUTIONS, INC",
+          "role": "CONTRACTOR-GENERAL CONTRACTOR"
+        }
+      ]
+    },
+    {
+      "id": "3465461",
+      "permit_": "101090685",
+      "permit_type": "PERMIT - RENOVATION/ALTERATION",
+      "issue_date": "2026-11-24T00:00:00.000",
+      "work_description": "SELF-CERT 2019 CBRC: INTERIOR ALTERATIONS TO THE 1ST FLOOR EYE CLINIC WITHIN AN EXISTING MEDICAL OFFICE BUILDING. WORK INCLUDES NEW PARTITIONS, DOORS, CEILINGS, LIGHTING, MILLWORK, AND FINISHES THROUGHOUT. ASSOCIATED ELECTRICAL, MECHANICAL, AND PLUMBING WORK AS PER PLANS. (OCCUPANCY GROUP B; TYPE 1B CONSTRUCTION)",
+      "reported_cost": "7727011",
+      "street_number": "3241",
+      "street_direction": "S",
+      "street_name": "MICHIGAN AVE",
+      "contractor_businesses": [
+        {
+          "name": "BERGLUND CONSTRUCTION COMPANY",
+          "role": "CONTRACTOR-GENERAL CONTRACTOR"
+        }
+      ]
+    },
+    {
+      "id": "3465757",
+      "permit_": "101090833",
+      "permit_type": "PERMIT - RENOVATION/ALTERATION",
+      "issue_date": "2026-11-24T00:00:00.000",
+      "work_description": "SELF-CERT 2019 CBC: INTERIOR FIT-OUT FOR AN OUTPATIENT CLINIC/MEDICAL OFFICE(S) GOING INTO THE GROUND FLOOR TENANT SPACE, IN AN EXISTING MULTI-FLOOR BUILDING, AS PER PLANS. (EXISTING BLDG: OCCUPANCY TYPE = BUSINESS (B), CONSTRUCTION CLASSIFICATION = 1A, SPRINKLERED BLDG).",
+      "reported_cost": "800000",
+      "street_number": "1500",
+      "street_direction": "N",
+      "street_name": "KINGSBURY ST",
+      "contractor_businesses": [
+        {
+          "name": "CITADEL CONSTRUCTION GROUP LLC",
+          "role": "CONTRACTOR-GENERAL CONTRACTOR"
+        }
+      ]
+    },
+    {
+      "id": "3466143",
+      "permit_": "101091013",
+      "permit_type": "PERMIT - RENOVATION/ALTERATION",
+      "issue_date": "2026-11-24T00:00:00.000",
+      "work_description": "SELF-CERT SUITE 1625: PARTIAL DEMOLITION OF EXISTING TENANT BUILD OUT, ARCHITECTURAL SCOPE OF WORK TO INCLUDE NEW PARTITIONS, MILLWORK, LIGHTING, AND FINISH WORK WHERE APPLICABLE. OVERALL SCOPE ALSO INCLUDE RELATED ELECTRICAL AND MECHANICAL WORK. THIS PROJECT DOES NOT INCLUDE A CHANGE OF OCCUPANCY.",
+      "reported_cost": "132000",
+      "street_number": "200",
+      "street_direction": "W",
+      "street_name": "MADISON ST",
+      "contractor_businesses": [
+        {
+          "name": "CENTRE CONSTRUCTION SERVICES LLC",
+          "role": "CONTRACTOR-GENERAL CONTRACTOR"
+        }
+      ]
+    },
+    {
+      "id": "N3013378",
+      "permit_": "B200520943",
+      "permit_type": "PERMIT – EXPRESS PERMIT PROGRAM",
+      "issue_date": "2026-11-24T00:00:00.000",
+      "work_description": "LOW VOLTAGE/COMMUNICATION ELECTRICAL WORK. INSTALL SECURITY. SPECIFIC LOCATION: RETAIL SPACE.",
+      "reported_cost": "11000",
+      "street_number": "112",
+      "street_direction": "E",
+      "street_name": "OAK ST",
+      "contractor_businesses": []
+    },
+    {
+      "id": "3456604",
+      "permit_": "101086744",
+      "permit_type": "PERMIT - RENOVATION/ALTERATION",
+      "issue_date": "2026-11-23T00:00:00.000",
+      "work_description": "DDS 2019 CBRC: TENANT IMPROVEMENTS FOR WAREHOUSE AND SUPPORT FUNCTIONS INCLUDING RESTROOMS AND OFFICE IN AN EXISTING WAREHOUSE AS PER PLANS. (OCCUPANCIES B, S-1, S-2, F-1,F-2; CONSTRUCTION TYPE IIB)CONSULTANT REVIEWER: V3 COMPANIES OF IL",
+      "reported_cost": "1187000",
+      "street_number": "12004",
+      "street_direction": "S",
+      "street_name": "BURLEY AVE",
+      "contractor_businesses": [
+        {
+          "name": "BLUE WATER BUILDERS, INC.",
+          "role": "CONTRACTOR-GENERAL CONTRACTOR"
+        }
+      ]
+    },
+    {
+      "id": "N3012954",
+      "permit_": "B200520828",
+      "permit_type": "PERMIT – EXPRESS PERMIT PROGRAM",
+      "issue_date": "2026-11-23T00:00:00.000",
+      "work_description": "LINE VOLTAGE ELECTRICAL WORK. REPAIR OR ALTER DEVICES ON EXISTING CIRCUITS. RECEPTACLE OUTLETS: 10 . LIGHTING OUTLETS: 10. SPECIFIC LOCATION: FIRST FLOOR RESTAURANT AND BASEMENT.",
+      "reported_cost": "8000",
+      "street_number": "2861",
+      "street_direction": "W",
+      "street_name": "CERMAK RD",
+      "contractor_businesses": []
+    },
+    {
+      "id": "3459739",
+      "permit_": "101088126",
+      "permit_type": "PERMIT - RENOVATION/ALTERATION",
+      "issue_date": "2026-11-20T00:00:00.000",
+      "work_description": "SELF-CERT 2019 CBRC: ALTERNATIONS FOR A NEW PRIVATE ATTACHED GARAGE WITH NEW EXTERIOR OVERHEAD GARAGE DOOR IN AN EXISTING 1-STORY MASONRY HEAVY TIMBER COMMERCIAL BUILDING WITH NO BASEMENT. NO WORK TO RETAIL SPACE OR ANY OF THE OTHER TENANT SPACES.(OCCUPANCY GROUP M & A; TYPE IIIA CONSTRUCTION)",
+      "reported_cost": "50000",
+      "street_number": "1504",
+      "street_direction": "N",
+      "street_name": "FREMONT ST",
+      "contractor_businesses": [
+        {
+          "name": "BEAM CONSTRUCTION LLC",
+          "role": "CONTRACTOR-GENERAL CONTRACTOR"
+        }
+      ]
+    },
+    {
+      "id": "3465424",
+      "permit_": "101090664",
+      "permit_type": "PERMIT - RENOVATION/ALTERATION",
+      "issue_date": "2026-11-20T00:00:00.000",
+      "work_description": "INTERIOR TENANT BUILD-OUT FOR A TENANT, MORGAN & MORGAN LOCATED ON LEVEL 17 AND 18.  THE CURRENT OCCUPANCY IS A BUSINESS USE AND THE PROPOSED OCCUPANCY IS A BUSINESS USE.  THE PROJECT IS LOCATED IN AN EXISTING HIGH-RISE BUILDING AND IS FULLY SPRINKLERED AND HAS A FULL FIRE ALARM SYSTEM.",
+      "reported_cost": "1670000",
+      "street_number": "161",
+      "street_direction": "N",
+      "street_name": "CLARK ST",
+      "contractor_businesses": [
+        {
+          "name": "ONNI CONTRACTING (CHICAGO) INC",
+          "role": "CONTRACTOR-GENERAL CONTRACTOR"
+        }
+      ]
+    },
+    {
+      "id": "3451312",
+      "permit_": "101084279",
+      "permit_type": "PERMIT - RENOVATION/ALTERATION",
+      "issue_date": "2026-11-19T00:00:00.000",
+      "work_description": "SPR 2019 CBRC: INTERIOR RENOVATION OF THE EXISTING FIRST FLOOR AND BASEMENT FOR NEW RETAIL TENANT SPACE WITHIN THE EXISTING 4-STORY MIX-USE BUILDING. WORK TO INCLUDED MECH, ELECTRICAL, AND PLUMBING RENOVATIONS. NO WORK TO RESIDENTIAL UNITS AND EXTERIOR PERMIT APPLIED FOR SEPARATELY.  (OCCUPANCY GROUP M, S1, & R2; TYPE IIIA CONSTRUCTION)",
+      "reported_cost": "1000000",
+      "street_number": "1572",
+      "street_direction": "N",
+      "street_name": "MILWAUKEE AVE",
+      "contractor_businesses": [
+        {
+          "name": "JAMES M, BARB CONSTRUCTION, INC",
+          "role": "CONTRACTOR-GENERAL CONTRACTOR"
+        }
+      ]
+    }
+  ],
+  "sample_method": "First 18 of 142 broad commercial keyword hits in issue_date DESC,id ASC order. Not random or representative. Personal owner fields excluded; general-contractor business fields retained."
+}

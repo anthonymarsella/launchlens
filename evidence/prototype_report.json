@@ -1,0 +1,536 @@
+{
+  "as_of": "2026-11-28",
+  "mode": "offline_feasibility_prototype",
+  "input_rows": 18,
+  "unique_permit_records": 18,
+  "counts": {
+    "exclude_scope_technical_room": 1,
+    "candidate": 13,
+    "exclude_scope_solar": 1,
+    "exclude_permit_type": 2,
+    "hold_scope_conflict": 1
+  },
+  "quarantined": [],
+  "records": [
+    {
+      "record": {
+        "source": "chicago:ydr8-5enu",
+        "source_id": "3461315",
+        "permit_number": "101088798",
+        "issued_date": "2026-11-25",
+        "permit_type": "PERMIT - RENOVATION/ALTERATION",
+        "description": "SPR 2019 CBRC: INTERIOR ALTERATIONS TO EXISTING 39TH AND 40TH FLOOR OFFICE SPACES FOR NEW IDF & UPS ROOMS. LEVEL 39 IDF AND LEVEL 40 IDF AND UPS. SCOPE TO INCLUDE NEW PARTITIONS, CEILINGS, FINISHES AND ASSOCIATED MEP. NO CHANGE TO EXISTING USE. (BUSINESS / 1A)",
+        "address": "233 S WACKER DR",
+        "address_complete": true,
+        "permit_status": "ACTIVE",
+        "permit_milestone": "PERMIT ISSUED (FEE DUE)",
+        "general_contractor_businesses": [
+          "EXECUTIVE CONSTRUCTION , INC."
+        ],
+        "reported_construction_cost_usd": "70000",
+        "source_url": "https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu/explore/query/SELECT%20%2A%20WHERE%20%60permit_%60%20%3D%20%27101088798%27/page/filter",
+        "source_api_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?id=3461315",
+        "version_hash": "553017639e22478950688f659a87dded58b245956a78da156b38c7fb52e09706"
+      },
+      "status": "exclude_scope_technical_room",
+      "review": null
+    },
+    {
+      "record": {
+        "source": "chicago:ydr8-5enu",
+        "source_id": "3464280",
+        "permit_number": "101090152",
+        "issued_date": "2026-11-25",
+        "permit_type": "PERMIT - NEW CONSTRUCTION",
+        "description": "SELF-CERT 2019 CBC: INITIAL TENANT BUILD OUT OF GROUND FLOOR RETAIL SPACE WITH ASSOCIATED ELECTRICAL, PLUMBING, AND MECHANICAL WORK AS PER PLANS. (OCCUPANCY GROUP: M; CONSTRUCTION TYPE: 1B)",
+        "address": "4025 N CICERO AVE",
+        "address_complete": true,
+        "permit_status": "ACTIVE",
+        "permit_milestone": "PERMIT ISSUED (FEE DUE)",
+        "general_contractor_businesses": [
+          "NOVAK CONSTRUCTION COMPANY"
+        ],
+        "reported_construction_cost_usd": "250000",
+        "source_url": "https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu/explore/query/SELECT%20%2A%20WHERE%20%60permit_%60%20%3D%20%27101090152%27/page/filter",
+        "source_api_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?id=3464280",
+        "version_hash": "7eefffa096e78a790f84c60fc713d7409b75139888223e5e1b2ae8f064268044"
+      },
+      "status": "candidate",
+      "review": {
+        "source_id": "3464280",
+        "label": "candidate",
+        "evidence": "INITIAL TENANT BUILD OUT OF GROUND FLOOR RETAIL SPACE",
+        "analysis": "A retail fit-out is relevant to screening for final-cleaning work. This permit does not establish an open cleaning bid.",
+        "timing": "unknown",
+        "buying_intent": "unknown"
+      }
+    },
+    {
+      "record": {
+        "source": "chicago:ydr8-5enu",
+        "source_id": "3464643",
+        "permit_number": "101090292",
+        "issued_date": "2026-11-25",
+        "permit_type": "PERMIT - RENOVATION/ALTERATION",
+        "description": "SELF-CERT 2019 CBRC: INTERIOR REMODEL OF A COMMERCIAL SPACE CONSISTING OF A BAR LOCATED ON THE FIRST FLOOR AND A RESTAURANT ON THE LOWER LEVEL (WACKER DRIVE) IN EXIST 6 STORY COMMERCIAL BLDG WITH LOWER LEVEL (OCCUPANCY A-2, DC-16, TYPE IV CONST)",
+        "address": "180 N WACKER DR",
+        "address_complete": true,
+        "permit_status": "ACTIVE",
+        "permit_milestone": "PERMIT ISSUED (FEE DUE)",
+        "general_contractor_businesses": [
+          "CRE8IVE VISION GROUP LLC"
+        ],
+        "reported_construction_cost_usd": "400000",
+        "source_url": "https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu/explore/query/SELECT%20%2A%20WHERE%20%60permit_%60%20%3D%20%27101090292%27/page/filter",
+        "source_api_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?id=3464643",
+        "version_hash": "094d2e3e6e2c18aa50a22f3e063be204af0cce2f774cd3d83f42f6bcccf7837e"
+      },
+      "status": "candidate",
+      "review": {
+        "source_id": "3464643",
+        "label": "candidate",
+        "evidence": "INTERIOR REMODEL OF A COMMERCIAL SPACE",
+        "analysis": "A restaurant and bar interior remodel may need cleanup. Availability of a cleaning subcontract is unknown.",
+        "timing": "unknown",
+        "buying_intent": "unknown"
+      }
+    },
+    {
+      "record": {
+        "source": "chicago:ydr8-5enu",
+        "source_id": "3451315",
+        "permit_number": "101084280",
+        "issued_date": "2026-11-24",
+        "permit_type": "PERMIT - RENOVATION/ALTERATION",
+        "description": "SPR 2019 CBC: INSTALLATION OF 164.30 KWSTC SYSTEM USING (310) SILFAB SOLAR PV MODULES OR EQUIVALENT WITH 530 WATTS OF POWER EACH ON FLAT OFF OF 4-STORY CPS SCHOOL.",
+        "address": "3200 S CALUMET AVE",
+        "address_complete": true,
+        "permit_status": "ACTIVE",
+        "permit_milestone": "INSPECTIONS",
+        "general_contractor_businesses": [
+          "AGAE CONTRACTORS, INC."
+        ],
+        "reported_construction_cost_usd": "1121560",
+        "source_url": "https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu/explore/query/SELECT%20%2A%20WHERE%20%60permit_%60%20%3D%20%27101084280%27/page/filter",
+        "source_api_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?id=3451315",
+        "version_hash": "1521a7da89acf0271fb69fd24860b677247a035a39fe599a1b9e47971d07a072"
+      },
+      "status": "exclude_scope_solar",
+      "review": null
+    },
+    {
+      "record": {
+        "source": "chicago:ydr8-5enu",
+        "source_id": "3457375",
+        "permit_number": "101087047",
+        "issued_date": "2026-11-24",
+        "permit_type": "PERMIT - NEW CONSTRUCTION",
+        "description": "SPR 2019 CBC: PROPOSED REMOVAL OF EXISTING NON-ACCESSORY PARKING LOT AND CONSTRUCTION OF A 1-STORY 2174 SQ.FT. DRIVE THRU RESTAURANT WITH 7 OUTDOOR PARKING SPACES AND ASSOCIATED SITE WORK, INCLUDING FENCE AND TRASH ENCLOSURE PER PLANS (OCCUPANCY TYPE: B; CONSTRUCTION TYPE: IIIB",
+        "address": "5947 S KEDZIE AVE",
+        "address_complete": true,
+        "permit_status": "ACTIVE",
+        "permit_milestone": "INSPECTIONS (CERTIFICATE OF OCCUPANCY REQUIRED)",
+        "general_contractor_businesses": [
+          "FORTICON LLC"
+        ],
+        "reported_construction_cost_usd": "1000000",
+        "source_url": "https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu/explore/query/SELECT%20%2A%20WHERE%20%60permit_%60%20%3D%20%27101087047%27/page/filter",
+        "source_api_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?id=3457375",
+        "version_hash": "76f0ab0f59f6568329ef443941107faa3b2d82c2ca723a05f4cb7150e97a26f3"
+      },
+      "status": "candidate",
+      "review": {
+        "source_id": "3457375",
+        "label": "candidate",
+        "evidence": "CONSTRUCTION OF A 1-STORY 2174 SQ.FT. DRIVE THRU RESTAURANT",
+        "analysis": "New restaurant construction is a possible future cleaning prospect. No completion date is provided.",
+        "timing": "unknown",
+        "buying_intent": "unknown"
+      }
+    },
+    {
+      "record": {
+        "source": "chicago:ydr8-5enu",
+        "source_id": "3459775",
+        "permit_number": "101088140",
+        "issued_date": "2026-11-24",
+        "permit_type": "PERMIT - RENOVATION/ALTERATION",
+        "description": "SELF-CERT 2019 CBRC: INTERIOR ALTERATIONS TO EXISTING OFFICE BUILDING ON THE 20TH FLOOR, OFFICE SUITE 2050. WORK INCLUDES DEMOLITION AND CONSTRUCTION OF PARTITIONS, DOORS, CEILINGS, LIGHTING, MILLWORK, AND FINISHES. NEW MECHANICAL, ELECTRICAL, AND PLUMBING WORK PER PLANS. (OCCUPANCY GROUP B; TYPE IA CONSTRUCTION)",
+        "address": "303 W MADISON ST",
+        "address_complete": true,
+        "permit_status": "ACTIVE",
+        "permit_milestone": "INSPECTIONS",
+        "general_contractor_businesses": [
+          "DEVELOPMENT SOLUTIONS, INC"
+        ],
+        "reported_construction_cost_usd": "225000",
+        "source_url": "https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu/explore/query/SELECT%20%2A%20WHERE%20%60permit_%60%20%3D%20%27101088140%27/page/filter",
+        "source_api_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?id=3459775",
+        "version_hash": "9284d0085f6304d96ebd9f810319d240ad2637ee10ee5caf08b2bd417bc7eb43"
+      },
+      "status": "candidate",
+      "review": {
+        "source_id": "3459775",
+        "label": "candidate",
+        "evidence": "INTERIOR ALTERATIONS TO EXISTING OFFICE BUILDING",
+        "analysis": "Office interior alteration is relevant to screening. Do not infer that a subcontractor has not been selected.",
+        "timing": "unknown",
+        "buying_intent": "unknown"
+      }
+    },
+    {
+      "record": {
+        "source": "chicago:ydr8-5enu",
+        "source_id": "3462844",
+        "permit_number": "101089463",
+        "issued_date": "2026-11-24",
+        "permit_type": "PERMIT - RENOVATION/ALTERATION",
+        "description": "SELF-CERT 2019 CBRC: GREY SHELL TENANT BUILD-OUT FOR VACANT GROUND-LEVEL COMMERCIAL SPACE IN 5-STORY MIXED USE BUILDING 34 DWELLING UNITS AND BASEMENT. 34 EXISTING ON-SITE PARKING SPACES TO REMAIN. NO WORK TO DWELLING UNITS ABOVE. NO CHANGE TO DEMISING WALLS OR COMMON AREAS. BUILDING IS FULLY SPRINKLERED. OCCUPANCY GROUP B, CONSTRUCTION TYPE III-A.",
+        "address": "691 N MILWAUKEE AVE",
+        "address_complete": true,
+        "permit_status": "ACTIVE",
+        "permit_milestone": "INSPECTIONS",
+        "general_contractor_businesses": [
+          "BEAM CONSTRUCTION LLC"
+        ],
+        "reported_construction_cost_usd": "370000",
+        "source_url": "https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu/explore/query/SELECT%20%2A%20WHERE%20%60permit_%60%20%3D%20%27101089463%27/page/filter",
+        "source_api_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?id=3462844",
+        "version_hash": "e4293994c4c4c4fcf2d42b8912ef5064a4bce4f71231b4988e4022f363190f22"
+      },
+      "status": "candidate",
+      "review": {
+        "source_id": "3462844",
+        "label": "candidate",
+        "evidence": "GREY SHELL TENANT BUILD-OUT",
+        "analysis": "Commercial shell work could be relevant; shell completion is not tenant occupancy or a verified final-clean date.",
+        "timing": "unknown",
+        "buying_intent": "unknown"
+      }
+    },
+    {
+      "record": {
+        "source": "chicago:ydr8-5enu",
+        "source_id": "3465191",
+        "permit_number": "101090552",
+        "issued_date": "2026-11-24",
+        "permit_type": "PERMIT - RENOVATION/ALTERATION",
+        "description": "SELF CERT 2019 CBRC: INTERIOR ALTERATIONS TO AN EXISTING OFFICE SUITE 1150 AS PER PLANS. WORK TO TO INCLUDE DEMO, NEW PARTITIONS, LIGHTING, MECHANICAL, AND ELECTRICAL. NO STRUCTURAL WORK. NO CHANGE IN USE. (CONSTRUCTION TYPE: 1A; OCCUPANCY: B-BUSINESS)",
+        "address": "1 N FRANKLIN ST",
+        "address_complete": true,
+        "permit_status": "ACTIVE",
+        "permit_milestone": "PERMIT ISSUED (FEE DUE)",
+        "general_contractor_businesses": [
+          "ALLEGIANCE CONSTRUCTION GROUP, INC."
+        ],
+        "reported_construction_cost_usd": "260318",
+        "source_url": "https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu/explore/query/SELECT%20%2A%20WHERE%20%60permit_%60%20%3D%20%27101090552%27/page/filter",
+        "source_api_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?id=3465191",
+        "version_hash": "5ae5c4c47af894403c56a70f1fd3cbb18ca72ed94dc3bd1a5949cfa37de8f69c"
+      },
+      "status": "candidate",
+      "review": {
+        "source_id": "3465191",
+        "label": "candidate",
+        "evidence": "INTERIOR ALTERATIONS TO AN EXISTING OFFICE SUITE 1150",
+        "analysis": "Office suite renovation may create cleaning scope; current procurement status is unknown.",
+        "timing": "unknown",
+        "buying_intent": "unknown"
+      }
+    },
+    {
+      "record": {
+        "source": "chicago:ydr8-5enu",
+        "source_id": "3465317",
+        "permit_number": "101090602",
+        "issued_date": "2026-11-24",
+        "permit_type": "PERMIT - RENOVATION/ALTERATION",
+        "description": "INTERIOR ALTERATIONS TO APPROXIMATELY 2,227 SQ.FT. OF COMMERCIAL OFFICE SPACE ON THE 39TH FLOOR IN THE CENTRAL BUSINESS DISTRICT.  NO STRUCTURAL WORK. SCOPE INCLUDES NEW METAL STUD/DRYWALL PARTITIONS, REVISED LIGHTING AND OUTLETS, NEW CARPET AND PAINT. THE PROPOSED USE IS BUSINESS. THE CURRENT USE IS BUSINESS. OCCUPANCY IS !A.",
+        "address": "110 N WACKER DR",
+        "address_complete": true,
+        "permit_status": "ACTIVE",
+        "permit_milestone": "PERMIT ISSUED (FEE DUE)",
+        "general_contractor_businesses": [
+          "DEVELOPMENT SOLUTIONS, INC"
+        ],
+        "reported_construction_cost_usd": "480000",
+        "source_url": "https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu/explore/query/SELECT%20%2A%20WHERE%20%60permit_%60%20%3D%20%27101090602%27/page/filter",
+        "source_api_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?id=3465317",
+        "version_hash": "f30ae8c859127fb0089bfc34d39d2e1b8a336c8af76d245975308a7f61dd8458"
+      },
+      "status": "candidate",
+      "review": {
+        "source_id": "3465317",
+        "label": "candidate",
+        "evidence": "INTERIOR ALTERATIONS TO APPROXIMATELY 2,227 SQ.FT. OF COMMERCIAL OFFICE SPACE",
+        "analysis": "The described interior office project is relevant. The reported construction cost is not a cleaning contract value.",
+        "timing": "unknown",
+        "buying_intent": "unknown"
+      }
+    },
+    {
+      "record": {
+        "source": "chicago:ydr8-5enu",
+        "source_id": "3465461",
+        "permit_number": "101090685",
+        "issued_date": "2026-11-24",
+        "permit_type": "PERMIT - RENOVATION/ALTERATION",
+        "description": "SELF-CERT 2019 CBRC: INTERIOR ALTERATIONS TO THE 1ST FLOOR EYE CLINIC WITHIN AN EXISTING MEDICAL OFFICE BUILDING. WORK INCLUDES NEW PARTITIONS, DOORS, CEILINGS, LIGHTING, MILLWORK, AND FINISHES THROUGHOUT. ASSOCIATED ELECTRICAL, MECHANICAL, AND PLUMBING WORK AS PER PLANS. (OCCUPANCY GROUP B; TYPE 1B CONSTRUCTION)",
+        "address": "3241 S MICHIGAN AVE",
+        "address_complete": true,
+        "permit_status": "ACTIVE",
+        "permit_milestone": "PERMIT ISSUED (FEE DUE)",
+        "general_contractor_businesses": [
+          "BERGLUND CONSTRUCTION COMPANY"
+        ],
+        "reported_construction_cost_usd": "7727011",
+        "source_url": "https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu/explore/query/SELECT%20%2A%20WHERE%20%60permit_%60%20%3D%20%27101090685%27/page/filter",
+        "source_api_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?id=3465461",
+        "version_hash": "d32620ea3e51d45566e347d28a366eb7b1f8adaf100f12a0be2c9b4214dc33bb"
+      },
+      "status": "candidate",
+      "review": {
+        "source_id": "3465461",
+        "label": "candidate",
+        "evidence": "INTERIOR ALTERATIONS TO THE 1ST FLOOR EYE CLINIC",
+        "analysis": "Medical office interior work may create cleaning scope; specialized cleaning requirements are not stated.",
+        "timing": "unknown",
+        "buying_intent": "unknown"
+      }
+    },
+    {
+      "record": {
+        "source": "chicago:ydr8-5enu",
+        "source_id": "3465757",
+        "permit_number": "101090833",
+        "issued_date": "2026-11-24",
+        "permit_type": "PERMIT - RENOVATION/ALTERATION",
+        "description": "SELF-CERT 2019 CBC: INTERIOR FIT-OUT FOR AN OUTPATIENT CLINIC/MEDICAL OFFICE(S) GOING INTO THE GROUND FLOOR TENANT SPACE, IN AN EXISTING MULTI-FLOOR BUILDING, AS PER PLANS. (EXISTING BLDG: OCCUPANCY TYPE = BUSINESS (B), CONSTRUCTION CLASSIFICATION = 1A, SPRINKLERED BLDG).",
+        "address": "1500 N KINGSBURY ST",
+        "address_complete": true,
+        "permit_status": "ACTIVE",
+        "permit_milestone": "PERMIT ISSUED (FEE DUE)",
+        "general_contractor_businesses": [
+          "CITADEL CONSTRUCTION GROUP LLC"
+        ],
+        "reported_construction_cost_usd": "800000",
+        "source_url": "https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu/explore/query/SELECT%20%2A%20WHERE%20%60permit_%60%20%3D%20%27101090833%27/page/filter",
+        "source_api_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?id=3465757",
+        "version_hash": "f311fdf0e0f7a0b67bd3da9665e254c37565970414aa877f9bbc328f798ef26c"
+      },
+      "status": "candidate",
+      "review": {
+        "source_id": "3465757",
+        "label": "candidate",
+        "evidence": "INTERIOR FIT-OUT FOR AN OUTPATIENT CLINIC/MEDICAL OFFICE",
+        "analysis": "A clinic fit-out is a possible prospect; no cleaning specification or selection status is available.",
+        "timing": "unknown",
+        "buying_intent": "unknown"
+      }
+    },
+    {
+      "record": {
+        "source": "chicago:ydr8-5enu",
+        "source_id": "3466143",
+        "permit_number": "101091013",
+        "issued_date": "2026-11-24",
+        "permit_type": "PERMIT - RENOVATION/ALTERATION",
+        "description": "SELF-CERT SUITE 1625: PARTIAL DEMOLITION OF EXISTING TENANT BUILD OUT, ARCHITECTURAL SCOPE OF WORK TO INCLUDE NEW PARTITIONS, MILLWORK, LIGHTING, AND FINISH WORK WHERE APPLICABLE. OVERALL SCOPE ALSO INCLUDE RELATED ELECTRICAL AND MECHANICAL WORK. THIS PROJECT DOES NOT INCLUDE A CHANGE OF OCCUPANCY.",
+        "address": "200 W MADISON ST",
+        "address_complete": true,
+        "permit_status": "ACTIVE",
+        "permit_milestone": "PERMIT ISSUED (FEE DUE)",
+        "general_contractor_businesses": [
+          "CENTRE CONSTRUCTION SERVICES LLC"
+        ],
+        "reported_construction_cost_usd": "132000",
+        "source_url": "https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu/explore/query/SELECT%20%2A%20WHERE%20%60permit_%60%20%3D%20%27101091013%27/page/filter",
+        "source_api_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?id=3466143",
+        "version_hash": "acb4c4080f31d54b12154b6f49b51dd3870d0bde5ddfc9aa37a8053c1c3fd86a"
+      },
+      "status": "candidate",
+      "review": {
+        "source_id": "3466143",
+        "label": "candidate",
+        "evidence": "NEW PARTITIONS, MILLWORK, LIGHTING, AND FINISH WORK",
+        "analysis": "Suite 1625 is an interior tenant alteration with new finishes. Completion timing and any cleaning subcontract are unknown.",
+        "timing": "unknown",
+        "buying_intent": "unknown"
+      }
+    },
+    {
+      "record": {
+        "source": "chicago:ydr8-5enu",
+        "source_id": "N3013378",
+        "permit_number": "B200520943",
+        "issued_date": "2026-11-24",
+        "permit_type": "PERMIT - EXPRESS PERMIT PROGRAM",
+        "description": "LOW VOLTAGE/COMMUNICATION ELECTRICAL WORK. INSTALL SECURITY. SPECIFIC LOCATION: RETAIL SPACE.",
+        "address": "112 E OAK ST",
+        "address_complete": true,
+        "permit_status": "ACTIVE",
+        "permit_milestone": "INSPECTION ELIGIBLE",
+        "general_contractor_businesses": [],
+        "reported_construction_cost_usd": "11000",
+        "source_url": "https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu/explore/query/SELECT%20%2A%20WHERE%20%60permit_%60%20%3D%20%27B200520943%27/page/filter",
+        "source_api_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?id=N3013378",
+        "version_hash": "44aab44a6b12943a757f4c8425468630d83ce2ce385923222e0dad486390bbef"
+      },
+      "status": "exclude_permit_type",
+      "review": null
+    },
+    {
+      "record": {
+        "source": "chicago:ydr8-5enu",
+        "source_id": "3456604",
+        "permit_number": "101086744",
+        "issued_date": "2026-11-23",
+        "permit_type": "PERMIT - RENOVATION/ALTERATION",
+        "description": "DDS 2019 CBRC: TENANT IMPROVEMENTS FOR WAREHOUSE AND SUPPORT FUNCTIONS INCLUDING RESTROOMS AND OFFICE IN AN EXISTING WAREHOUSE AS PER PLANS. (OCCUPANCIES B, S-1, S-2, F-1,F-2; CONSTRUCTION TYPE IIB)CONSULTANT REVIEWER: V3 COMPANIES OF IL",
+        "address": "12004 S BURLEY AVE",
+        "address_complete": true,
+        "permit_status": "ACTIVE",
+        "permit_milestone": "INSPECTIONS (CERTIFICATE OF OCCUPANCY REQUIRED)",
+        "general_contractor_businesses": [
+          "BLUE WATER BUILDERS, INC."
+        ],
+        "reported_construction_cost_usd": "1187000",
+        "source_url": "https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu/explore/query/SELECT%20%2A%20WHERE%20%60permit_%60%20%3D%20%27101086744%27/page/filter",
+        "source_api_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?id=3456604",
+        "version_hash": "f35ae065c6593dbfe79da294daeb587292a93081e4594648f5cfeb132beebbbc"
+      },
+      "status": "candidate",
+      "review": {
+        "source_id": "3456604",
+        "label": "candidate",
+        "evidence": "TENANT IMPROVEMENTS FOR WAREHOUSE AND SUPPORT FUNCTIONS",
+        "analysis": "Warehouse tenant improvements could create cleaning work; scope and timing require confirmation.",
+        "timing": "unknown",
+        "buying_intent": "unknown"
+      }
+    },
+    {
+      "record": {
+        "source": "chicago:ydr8-5enu",
+        "source_id": "N3012954",
+        "permit_number": "B200520828",
+        "issued_date": "2026-11-23",
+        "permit_type": "PERMIT - EXPRESS PERMIT PROGRAM",
+        "description": "LINE VOLTAGE ELECTRICAL WORK. REPAIR OR ALTER DEVICES ON EXISTING CIRCUITS. RECEPTACLE OUTLETS: 10 . LIGHTING OUTLETS: 10. SPECIFIC LOCATION: FIRST FLOOR RESTAURANT AND BASEMENT.",
+        "address": "2861 W CERMAK RD",
+        "address_complete": true,
+        "permit_status": "ACTIVE",
+        "permit_milestone": "INSPECTION ELIGIBLE",
+        "general_contractor_businesses": [],
+        "reported_construction_cost_usd": "8000",
+        "source_url": "https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu/explore/query/SELECT%20%2A%20WHERE%20%60permit_%60%20%3D%20%27B200520828%27/page/filter",
+        "source_api_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?id=N3012954",
+        "version_hash": "1172b70b0a024fc55ef12af15095d9a184ab6fdfe9c6a257fc04edf2e3b42551"
+      },
+      "status": "exclude_permit_type",
+      "review": null
+    },
+    {
+      "record": {
+        "source": "chicago:ydr8-5enu",
+        "source_id": "3459739",
+        "permit_number": "101088126",
+        "issued_date": "2026-11-20",
+        "permit_type": "PERMIT - RENOVATION/ALTERATION",
+        "description": "SELF-CERT 2019 CBRC: ALTERNATIONS FOR A NEW PRIVATE ATTACHED GARAGE WITH NEW EXTERIOR OVERHEAD GARAGE DOOR IN AN EXISTING 1-STORY MASONRY HEAVY TIMBER COMMERCIAL BUILDING WITH NO BASEMENT. NO WORK TO RETAIL SPACE OR ANY OF THE OTHER TENANT SPACES.(OCCUPANCY GROUP M & A; TYPE IIIA CONSTRUCTION)",
+        "address": "1504 N FREMONT ST",
+        "address_complete": true,
+        "permit_status": "ACTIVE",
+        "permit_milestone": "INSPECTIONS",
+        "general_contractor_businesses": [
+          "BEAM CONSTRUCTION LLC"
+        ],
+        "reported_construction_cost_usd": "50000",
+        "source_url": "https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu/explore/query/SELECT%20%2A%20WHERE%20%60permit_%60%20%3D%20%27101088126%27/page/filter",
+        "source_api_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?id=3459739",
+        "version_hash": "c914f14296ecbc11c768f9057e51a7af3ee630928b52853e91478da4a4387c5d"
+      },
+      "status": "hold_scope_conflict",
+      "review": null
+    },
+    {
+      "record": {
+        "source": "chicago:ydr8-5enu",
+        "source_id": "3465424",
+        "permit_number": "101090664",
+        "issued_date": "2026-11-20",
+        "permit_type": "PERMIT - RENOVATION/ALTERATION",
+        "description": "INTERIOR TENANT BUILD-OUT FOR A TENANT, MORGAN & MORGAN LOCATED ON LEVEL 17 AND 18.  THE CURRENT OCCUPANCY IS A BUSINESS USE AND THE PROPOSED OCCUPANCY IS A BUSINESS USE.  THE PROJECT IS LOCATED IN AN EXISTING HIGH-RISE BUILDING AND IS FULLY SPRINKLERED AND HAS A FULL FIRE ALARM SYSTEM.",
+        "address": "161 N CLARK ST",
+        "address_complete": true,
+        "permit_status": "ACTIVE",
+        "permit_milestone": "PERMIT ISSUED (FEE DUE)",
+        "general_contractor_businesses": [
+          "ONNI CONTRACTING (CHICAGO) INC"
+        ],
+        "reported_construction_cost_usd": "1670000",
+        "source_url": "https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu/explore/query/SELECT%20%2A%20WHERE%20%60permit_%60%20%3D%20%27101090664%27/page/filter",
+        "source_api_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?id=3465424",
+        "version_hash": "4a34adca6a98fc8b58b0518b1aa16ccd347796047e53a4e2b8304fe63240b2a6"
+      },
+      "status": "candidate",
+      "review": {
+        "source_id": "3465424",
+        "label": "candidate",
+        "evidence": "INTERIOR TENANT BUILD-OUT",
+        "analysis": "Interior tenant work is relevant to screening. The source does not establish an available cleaning contract.",
+        "timing": "unknown",
+        "buying_intent": "unknown"
+      }
+    },
+    {
+      "record": {
+        "source": "chicago:ydr8-5enu",
+        "source_id": "3451312",
+        "permit_number": "101084279",
+        "issued_date": "2026-11-19",
+        "permit_type": "PERMIT - RENOVATION/ALTERATION",
+        "description": "SPR 2019 CBRC: INTERIOR RENOVATION OF THE EXISTING FIRST FLOOR AND BASEMENT FOR NEW RETAIL TENANT SPACE WITHIN THE EXISTING 4-STORY MIX-USE BUILDING. WORK TO INCLUDED MECH, ELECTRICAL, AND PLUMBING RENOVATIONS. NO WORK TO RESIDENTIAL UNITS AND EXTERIOR PERMIT APPLIED FOR SEPARATELY.  (OCCUPANCY GROUP M, S1, & R2; TYPE IIIA CONSTRUCTION)",
+        "address": "1572 N MILWAUKEE AVE",
+        "address_complete": true,
+        "permit_status": "ACTIVE",
+        "permit_milestone": "INSPECTIONS",
+        "general_contractor_businesses": [
+          "JAMES M, BARB CONSTRUCTION, INC"
+        ],
+        "reported_construction_cost_usd": "1000000",
+        "source_url": "https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu/explore/query/SELECT%20%2A%20WHERE%20%60permit_%60%20%3D%20%27101084279%27/page/filter",
+        "source_api_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?id=3451312",
+        "version_hash": "1c3d6484a6754ffc77feb2df75575d67653192ea291f779d8decbf4e7ee94a1c"
+      },
+      "status": "candidate",
+      "review": {
+        "source_id": "3451312",
+        "label": "candidate",
+        "evidence": "INTERIOR RENOVATION OF THE EXISTING FIRST FLOOR AND BASEMENT FOR NEW RETAIL TENANT SPACE",
+        "analysis": "The retail interior renovation is potentially relevant; residential work is explicitly excluded by the notice.",
+        "timing": "unknown",
+        "buying_intent": "unknown"
+      }
+    }
+  ],
+  "limits": [
+    "No live model API call was made.",
+    "AI source quotations are mechanically checked; semantic accuracy is not proven.",
+    "Candidate means relevant to review, not verified buying intent.",
+    "Exact permit deduplication only; cross-permit project grouping is not implemented.",
+    "Only Chicago city records are covered, not the Chicago metropolitan area."
+  ],
+  "scenario_570_customers": {
+    "customers": "570.00",
+    "blended_price": "289.00",
+    "revenue": "164730.00",
+    "payments_and_billing": "6101.28",
+    "refund_bad_debt_reserve": "4941.90",
+    "partner_commission": "32946.00",
+    "delivery": "6840.00",
+    "replacement_acquisition": "8550.00",
+    "fixed_and_exception_allowance": "5000.00",
+    "pretax_operating_profit": "100350.82"
+  }
+}
