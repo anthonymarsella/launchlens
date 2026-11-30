@@ -22,7 +22,8 @@ Prepared November 28, 2026. Working name only; domain and trademark availability
 - Implemented normalization, evidence validation, exact-permit deduplication, scope screening, lifecycle checks, conservative abstention, date checks and economic arithmetic.
 - Ran **39 automated tests; all passed**. Saved the actual output in [test_run.txt](evidence/test_run.txt).
 - Generated a reproducible sample report from source records and the AI seed reviews.
-- No prospect messages, subscription purchases, merchant charges, public deployment or revenue occurred.
+- No prospect messages, subscription purchases, merchant charges, or revenue occurred.
+- The reviewed Chicago sample is published as a static site in [docs/](docs/index.html). It is a working preview, not a Providence launch and not a billed product.
 
 ## Run the proof
 Python 3.13 standard library; no installation or API key is needed for the offline proof. The optional live collector also requires curl.
@@ -34,7 +35,13 @@ python3 -B economics.py
 python3 -B digest_server.py
 ~~~
 
-The digest serves the reviewed sample at http://127.0.0.1:8765 . It is a local prototype: no email, billing, or public deployment. Mark a project useful, irrelevant, already hired, or outcome unknown; the choice is stored in evidence/digest_feedback.json.
+The local digest serves the reviewed sample at http://127.0.0.1:8765 . Marks there are stored in evidence/digest_feedback.json.
+
+The phone-ready copy is the static site in [docs/](docs/index.html). Open it at https://anthonymarsella.github.io/launchlens/ after GitHub Pages finishes its first build. Search, switch views, and mark a project; those marks stay in that browser. To change the design, edit docs/styles.css and docs/index.html. To rebuild the cards after the fixture changes, run:
+
+~~~sh
+python3 -B export_site.py
+~~~
 
 Optional read-only live fetch, which requires network access:
 ~~~sh

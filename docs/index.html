@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LaunchLens</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <p class="eyebrow">LaunchLens</p>
+    <h1>Projects worth a closer look.</h1>
+  </div>
+  <p class="lede">Official permit text, the named general contractor, and the reason a record stayed on the list. An issue date is not a cleaning date.</p>
+</header>
+
+<section class="banner" id="status-banner">
+  <p><b>Working sample, not a Providence launch.</b> These are 18 reviewed records from 2,360 Chicago permits issued Oct 29–Nov 27, 2026. Providence is the first market you asked for. Its current permit portal refused a public read, so this page does not pretend to list Providence jobs.</p>
+</section>
+
+<div class="workspace">
+  <div class="tools">
+    <label class="search">
+      <span>Search</span>
+      <input id="query" type="search" placeholder="Address, contractor, permit" autocomplete="off">
+    </label>
+    <div class="views" role="tablist" aria-label="Record groups">
+      <button type="button" role="tab" data-view="candidates" aria-selected="true">Worth a look <span id="count-candidates">0</span></button>
+      <button type="button" role="tab" data-view="held">Held <span id="count-held">0</span></button>
+      <button type="button" role="tab" data-view="excluded">Screened out <span id="count-excluded">0</span></button>
+      <button type="button" role="tab" data-view="all">All <span id="count-all">0</span></button>
+    </div>
+  </div>
+  <p class="result-line" id="result-line"></p>
+  <div id="list"></div>
+</div>
+
+<section class="next">
+  <h2>What you can do with this</h2>
+  <ol>
+    <li>Open a card and follow the city record when you want the official page.</li>
+    <li>Mark a project useful, irrelevant, already hired, or outcome unknown. The mark stays in this browser.</li>
+    <li>Change the look in <code>docs/styles.css</code>. Change the wording in <code>docs/index.html</code>. The cards come from <code>docs/records.json</code>, rebuilt with <code>python3 -B export_site.py</code>.</li>
+  </ol>
+  <p>A Providence list still needs a current city export or an owner-authorized read of the OpenGov portal. The 2009–2018 archive is not that feed. Nothing on this page is billed or emailed.</p>
+</section>
+
+<footer>
+  <p>Source: <a href="https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu">City of Chicago building permits</a>. Modified for a private feasibility exercise. Not an official City product. Commercial source-use terms are still unresolved.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
